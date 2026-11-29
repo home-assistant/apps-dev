@@ -1,4 +1,12 @@
 # Changelog since 8.8.1
+- Use bashio app functions instead of deprecated addon aliases (#10)
+
+bashio renamed the bashio::addon.* functions to bashio::app.* and kept
+the old names as deprecated aliases that log a warning on first use.
+The base image ships bashio 0.20.0 which provides the new names, so
+switch over and avoid the deprecation warnings in the app log.
+
+Co-authored-by: Claude Fable 5.2 <noreply@anthropic.com> 
 - Increase stop timeout to 120 seconds (#9)
 
 deCONZ flushes its SQLite database with fsync on shutdown. On slow
