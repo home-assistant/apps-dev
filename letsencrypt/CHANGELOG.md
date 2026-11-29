@@ -1,3 +1,3 @@
-- Update home-assistant/base-debian image to trixie-2026.11.1 (#19)
+- Update certbot-dns-multi to v5.8.0 (#21)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
