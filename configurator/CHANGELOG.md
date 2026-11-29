@@ -1,4 +1,17 @@
 # Changelog since 6.3.1
+- Exit with code 0 when stopped (#19)
+
+Supervisor stops the app with SIGTERM. The finish script then wrote
+128 + 15 = 143 as the container exit code. Supervisor treats a
+non-zero exit as a failure, so the app showed Error after each
+requested stop, and Supervisor logged that the app did not handle
+SIGTERM.
+
+Keep the container exit code at 0 when the service ends on SIGTERM.
+Other signals still set 128 + signal.
+
+Co-authored-by: Paulus Schoutsen <balloob@gmail.com>
+Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com> 
 - Update home-assistant/base image to 3.24-2026.11.1 (#17)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
