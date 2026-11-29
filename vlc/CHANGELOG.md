@@ -1,4 +1,26 @@
 # Changelog since 1.2.0
+- Send discovery from a oneshot, once per container start (#10)
+
+* Send discovery only until it succeeded once
+
+pulse-monitor restarts the vlc service whenever the PulseAudio socket
+goes away, and each restart sent the discovery message again. When
+Supervisor restarts and updates the audio plugin during its setup, that
+message is sent while the Supervisor API is not available and fails.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+
+* Send discovery from a oneshot instead
+
+Replace the marker file with a discovery oneshot that depends on the
+vlc service. It waits at most 5 seconds for VLC to listen, so a stop
+during that wait stays below the 10 second stop timeout.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+
+---------
+
+Co-authored-by: Claude Fable 5.2 <noreply@anthropic.com> 
 - Call the Supervisor API over its Unix socket (#9)
 
 Set supervisor_api_tcp to false. The app only calls the Supervisor API
