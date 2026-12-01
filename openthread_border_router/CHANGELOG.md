@@ -1,4 +1,7 @@
 # Changelog since 3.4.0
+- Update OTBR beta to v2026.12.0 (#43)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Update home-assistant/base-debian image to trixie-2026.11.1 (#41)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
