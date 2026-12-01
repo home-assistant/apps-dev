@@ -1,4 +1,7 @@
 # Changelog since 3.6.1
+- Update wyoming to v1.12.0 (#31)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Update home-assistant/base-debian image to trixie-2026.11.1 (#28)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
