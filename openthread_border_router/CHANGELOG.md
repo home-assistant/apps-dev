@@ -1,4 +1,7 @@
 # Changelog since 3.4.0
+- Update OTBR stable to v2026.11.0 (#45)
+
+Co-authored-by: Claude Fable 5.2 <noreply@anthropic.com> 
 - Replace universal-silabs-flasher with aiospinel (#27)
 
 * Replace universal-silabs-flasher with aiospinel
