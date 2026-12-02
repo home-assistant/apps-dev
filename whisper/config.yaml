@@ -1,4 +1,4 @@
-version: dcf68fe
+version: 39e20ed
 slug: whisper
 name: Whisper
 description: Speech-to-text with Whisper
@@ -11,6 +11,7 @@ discovery:
 - wyoming
 backup_exclude:
 - models*
+- sherpa-onnx*
 map:
 - app_config:rw
 options:

@@ -1,4 +1,5 @@
 # Changelog since 3.6.1
+- Exclude sherpa models from backup. (#30) 
 - Update wyoming to v1.12.0 (#31)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
