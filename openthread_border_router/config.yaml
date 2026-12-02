@@ -1,4 +1,4 @@
-version: '9125306'
+version: c8d5825
 breaking_versions:
 - 3.0.0
 slug: openthread_border_router
