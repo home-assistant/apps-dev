@@ -1,3 +1,3 @@
-- Update home-assistant/workflows action to v0.2.0 (#24)
+- Update certbot-dns-multi to v5.9.0 (#25)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
