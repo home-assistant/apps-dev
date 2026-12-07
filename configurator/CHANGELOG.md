@@ -1,4 +1,7 @@
 # Changelog since 6.3.1
+- Update home-assistant/workflows action to v0.2.0 (#21)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Exit with code 0 when stopped (#19)
 
 Supervisor stops the app with SIGTERM. The finish script then wrote
