@@ -1,4 +1,7 @@
 # Changelog since 7.1.3
+- Update home-assistant/workflows action to v0.2.0 (#18)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Update home-assistant/base-debian image to trixie-2026.11.1 (#16)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

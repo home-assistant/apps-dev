@@ -1,4 +1,4 @@
-version: 21f1656
+version: b8d103d
 slug: mosquitto
 name: Mosquitto broker
 description: An Open Source MQTT broker
