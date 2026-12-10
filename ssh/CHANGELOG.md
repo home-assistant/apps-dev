@@ -1,4 +1,7 @@
 # Changelog since 10.6.0
+- Pass the Supervisor socket into SSH and terminal sessions (#16)
+
+Co-authored-by: Claude Fable 5.2 <noreply@anthropic.com> 
 - Update home-assistant/workflows action to v0.2.0 (#15)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
