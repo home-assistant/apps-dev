@@ -1,1 +1,4 @@
-- Update wyoming-faster-whisper from 3.11.1 to 3.12.0. That release speeds up its `qwen3-asr` library, which the app does not offer, so the app works the same as 3.8.0
+# Changelog since 3.9.0
+- Update sherpa-onnx to v2.0.4 (#13)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
