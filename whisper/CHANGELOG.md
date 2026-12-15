@@ -1,10 +1,6 @@
-# Changelog since 3.9.0
-- Say which languages sherpa_streaming sends to Whisper (#38)
-
-Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com> 
-- Update ctranslate2 to v4.9.3 (#35)
-
-Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
-- Update sherpa-onnx to v2.0.4 (#13)
-
-Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- Update wyoming-faster-whisper from 3.12.0 to 3.13.0
+- With `sherpa_streaming` turned on, Hungarian, Italian, Dutch, Polish, Portuguese and Romanian now keep the Fluid Speech Pro model instead of switching to Whisper, as do Bulgarian and Slovak on systems with less than 5 GB of memory. These languages have no streaming model, and Whisper was much less accurate: on short Polish commands Whisper got 23-25% of words wrong, against 3% or less for Fluid Speech Pro. English, German, Spanish and French still use their streaming models. If you use one of these languages with `sherpa_streaming`, the first command after updating downloads Fluid Speech Pro (about 800 MB)
+- A `custom_model` from Hugging Face with `custom_model_type` set to `sherpa` now also loads when the repository has no int8 files
+- Update onnx-asr from 0.12.0 to 0.13.0, used for Russian, Lithuanian, and Bulgarian and Slovak on systems with enough memory
+- Update ctranslate2 to 4.9.3 and sherpa-onnx to 2.0.4
+- Say in the documentation which languages `sherpa_streaming` affects
