@@ -1,4 +1,10 @@
 # Changelog since 9.3.0
+- Update Matter Server to 1.6.2 (#40)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- Update home-assistant/workflows action to v0.2.0 (#35)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Update Matter Server to 1.6.1 (#31)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
