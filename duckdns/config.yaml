@@ -1,4 +1,4 @@
-version: 5d5395b
+version: 587f98c
 slug: duckdns
 name: Duck DNS
 description: Free Dynamic DNS (DynDNS or DDNS) service with Let's Encrypt support
@@ -38,3 +38,4 @@ schema:
   ipv4: str?
   ipv6: str?
 startup: services
+supervisor_api_tcp: false
