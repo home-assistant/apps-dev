@@ -1,4 +1,16 @@
 # Changelog since 3.5.0
+- Drop automatic disabling of beta mode (#54)
+
+When the previous beta was promoted to stable, a one-time migration was
+added which turns off the beta option on the first start. It relies on a
+marker file in /data, which is also missing on new installs. Enabling beta
+before the first start therefore got reverted, with a misleading warning
+about the previous beta now being stable.
+
+The promotion was a while ago, so most installs have migrated by now. Remove
+the migration and simply follow the beta option.
+
+Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com> 
 - Keep OTBR settings across a reset in the beta build (#53)
 
 A reset through the REST API (DELETE /node) re-creates the OpenThread
