@@ -1,4 +1,4 @@
-version: bc16848
+version: 4cad5fb
 slug: zwave_js
 name: Z-Wave JS
 description: Control a Z-Wave network with Home Assistant Z-Wave JS
