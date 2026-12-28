@@ -1,4 +1,4 @@
-version: 5296b43
+version: 48d4149
 slug: ssh
 name: Terminal & SSH
 description: Allow logging in remotely to Home Assistant using SSH
