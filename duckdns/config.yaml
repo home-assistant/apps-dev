@@ -1,4 +1,4 @@
-version: 587f98c
+version: e298a1f
 slug: duckdns
 name: Duck DNS
 description: Free Dynamic DNS (DynDNS or DDNS) service with Let's Encrypt support
