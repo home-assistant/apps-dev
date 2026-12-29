@@ -1,4 +1,5 @@
 # Changelog since 3.10.0
+- Make the Release Drafter config work with both v7 and v8 (#48) 
 - Update ctranslate2 to v4.9.5 (#46)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
