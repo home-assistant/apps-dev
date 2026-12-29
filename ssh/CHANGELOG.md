@@ -1,4 +1,7 @@
 # Changelog since 10.6.0
+- Update home-assistant/base image to 3.24-2026.12.0 (#19)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Update home-assistant/cli to v6.2.0 (#17)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
