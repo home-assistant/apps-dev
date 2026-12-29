@@ -1,4 +1,7 @@
 # Changelog since 3.5.0
+- Update home-assistant/base-debian image to trixie-2026.12.0 (#59)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Drop automatic disabling of beta mode (#54)
 
 When the previous beta was promoted to stable, a one-time migration was
