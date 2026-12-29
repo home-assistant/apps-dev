@@ -1,4 +1,4 @@
-version: aedcc75
+version: 6b527bf
 slug: samba
 name: Samba share
 description: Expose Home Assistant folders with SMB/CIFS
