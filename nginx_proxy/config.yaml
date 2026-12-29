@@ -1,4 +1,4 @@
-version: f375a13
+version: 041debe
 hassio_api: true
 slug: nginx_proxy
 name: NGINX Home Assistant SSL proxy
