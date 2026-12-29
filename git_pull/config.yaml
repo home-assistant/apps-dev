@@ -1,4 +1,4 @@
-version: 2bc356a
+version: e95f6a0
 slug: git_pull
 name: Git pull
 description: Simple git pull to update the local configuration

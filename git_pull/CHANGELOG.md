@@ -1,4 +1,7 @@
 # Changelog since 9.1.1
+- Update home-assistant/base image to 3.24-2026.12.0 (#19)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Use cp -R instead of cp -r in shell scripts (#15)
 
 ShellCheck 0.12.0 reports SC2336 for cp -r because POSIX leaves its
