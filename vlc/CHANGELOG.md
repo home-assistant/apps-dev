@@ -1,4 +1,8 @@
 # Changelog since 1.2.0
+- Make the Release Drafter config work with both v7 and v8 (#11) 
+- Update home-assistant/base image to 3.24-2026.12.0 (#12)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Send discovery from a oneshot, once per container start (#10)
 
 * Send discovery only until it succeeded once
